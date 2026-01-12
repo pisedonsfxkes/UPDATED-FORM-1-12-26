@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PISEDON'S FAKES</title>
+<style>
+body {
+font-family: 'Courier New', monospace;
+margin: 0;
+padding: 20px;
+background: #0d0d0d;
+color: #0f0;
+background-image: linear-gradient(rgba(0,255,0,0.03) 1px, transparent 1px),
+linear-gradient(90deg, rgba(0,255,0,0.03) 1px, transparent 1px);
+background-size: 50px 50px;
+}
+h2 {
+font-size: 36px;
+text-align: center;
+margin: 10px 0 20px;
+text-shadow: 0 0 10px #0f0, 0 0 20px #0f0;
+letter-spacing: 4px;
+animation: flicker 3s infinite alternate;
+}
+.disclaimer {
+text-align: center;
+font-weight: bold;
+color: #f00;
+text-shadow: 0 0 10px #f00;
+font-size: 18px;
+margin-bottom: 30px;
+}
+.item {
+margin-bottom: 20px;
+padding: 15px;
+border: 2px solid transparent;
+border-radius: 10px;
+transition: all 0.4s ease;
+position: relative;
+overflow: hidden;
+}
+.item::before {
+content: '';
+position: absolute;
+top: 0; left: -100%;
+width: 100%; height: 100%;
+background: linear-gradient(90deg, transparent, rgba(0,255,0,0.1), transparent);
+transition: 0.7s;
+}
+.item:hover::before { left: 100%; }
+
+label { display: block; margin: 12px 0 6px; font-weight: bold; }
+select, input {
+width: 100%;
+padding: 10px;
+background: #000;
+border: 1px solid #0f0;
+color: #0f0;
+border-radius: 5px;
+box-shadow: 0 0 10px rgba(0,255,0,0.3);
+transition: all 0.3s;
+}
+select:focus, input:focus {
+outline: none;
+box-shadow: 0 0 20px #0f0;
+transform: scale(1.02);
+}
+button[type="submit"] {
+display: block;
+width: 300px;
+margin: 40px auto;
+padding: 15px;
+font-size: 20px;
+font-weight: bold;
+background: #000;
+color: #0f0;
+border: 2px solid #0f0;
+border-radius: 10px;
+cursor: pointer;
+box-shadow: 0 0 20px #0f0;
+animation: pulse 2s infinite;
+transition: all 0.3s;
+}
+button[type="submit"]:hover {
+background: #0f0;
+color: #000;
+box-shadow: 0 0 40px #0f0;
+}
+
+@keyframes flicker {
+0%,100% { opacity: 1; }
+50% { opacity: 0.8; }
+}
+@keyframes pulse {
+0% { box-shadow: 0 0 20px #0f0; }
+50% { box-shadow: 0 0 40px #0f0; }
+100% { box-shadow: 0 0 20px #0f0; }
+}
+
+/* Category neon colors + glitch on hover */
+.blowjobs { border-color: #f00 !important; box-shadow: 0 0 20px #f00; }
+.cumshots { border-color: #fff !important; box-shadow: 0 0 20px #fff; }
+.handjobs { border-color: #00f !important; box-shadow: 0 0 20px #00f; }
+.footjobs { border-color: #a0f !important; box-shadow: 0 0 20px #a0f; }
+.titfuck { border-color: #ff69b4 !important; box-shadow: 0 0 20px #ff69b4; }
+.penetration { border-color: #ff8c00 !important; box-shadow: 0 0 20px #ff8c00; }
+.twerk { border-color: #ff0 !important; box-shadow: 0 0 20px #ff0; }
+.undress { border-color: #0f0 !important; box-shadow: 0 0 20px #0f0; }
+.other { border-color: #0ff !important; box-shadow: 0 0 20px #0ff; }
+.photo-enhancements { border-color: #ffff00 !important; box-shadow: 0 0 20px #ffff00; }
+.video-undress { border-color: #00ffff !important; box-shadow: 0 0 20px #00ffff; }
+</style>
+</head>
+<body>
+
+<h2>PISEDON'S FAKES</h2>
+<p class="disclaimer">DISCLAIMER - RESULTS DO NOT ALWAYS COME OUT AS PLANNED. PICTURE QUALITY DETERMINES THE QUALITY OF THE RESULT. NO FREE RE-GENS</p>
+
+<form action="https://formspree.io/f/xyzvkekl" method="POST">
+<div id="order-items"></div>
+<button type="submit">SUBMIT ORDER</button>
+</form>
+
+<script>
+// UPDATED SERVICES WITH ALL YOUR NEW EFFECTS
+const services = {
+"BLOWJOBS": [
+"WHIP OUT BBC X STROKING BJ", "WHIP OUT BBC X DICK SLAP", "BBC CHEEK BULDGE",
+"BBC FISHEYE BJ", "CLOSEUP BWC BJ", "BEST ORAL CREAMPIE", "DOUBLE BJ X CUMSHOT",
+"GLORYHOLE BJ", "2 GIRL BWC LICK", "2 GIRL BWC POV BJ", "DOUBLE HAND SLO BBC BJ",
+"MASSIVE COCK LOVER", "ASS UP BJ V2", "CUCK BJ V2", "BJ3WAY SKIING BBC BJ",
+"POV NO HANDS BJ", "HARD BLOWJOB ALT BBC", "DOUBLE DUTY BJ", "GLORYHOLE BBC STILLS",
+"TWISTING BLOWJO",
+"BJBBC", "GangBang BJ to Bukkake", "Inexperienced throat BBC", "Sloppy Blowjob V1",
+"BJBBC (NEW)", "Sloppy BWC Blowjob V1 (NEW)", "Roadhead BWC (NEW)", "Condom Blowjob BWC (NEW)",
+"BBCBJ V2", "XXL BBC BJ V4",
+"POVLookUp BBC BJ (NEW)", "FACEFUCK BUKKAKE BWC (NEW)", "CLASSIC BBC BJ V2 (NEW)",
+"BALLS LOVER BBC X (NEW)", "NBC BBC BJ X (NEW)", "XXL BBJ V4 ANGLE LEFT (NEW)",
+"MOUTFUL BBC FACE FUCK (NEW)", "SWALLOWED V1 BWC (NEW)", "HARD BLOWJOB ALT V2 BBC (NEW)"
+],
+"CUMSHOTS": [
+"HUGE CUM BUKKAKE", "BUKKAKE CLIPS", "CUM IN MOUTH CUT",
+"CUM IN MOUTH CUT X GARGLE & SWALLOW", "DOUBLE CUMSHOT", "CUM ON TONGUE",
+"MILKING TABLE", "CUM ROPES", "CUM HATER", "DOUBLE BBC HJ X CUMSHOT",
+"GET ON KNEES X WHIP OUT X CUMSHOT", "BUKKAKE STILLS", "BUKKAKE MANIA", "2 GIRL BUKKAKE",
+"HAIR BUKKAKE", "MOUTHFUL TONGUE CUM", "CUM ON ASS V2",
+"Finish Him HJ Cum", "Cum in Mouth 2", "Xmas Facial", "Christmas Cumslut", "Your special cumslut",
+"Cum of North 2 (NEW)", "BBC Sucking After Nut (NEW)", "Cum Aftermath",
+"Cum Covered Smile (NEW)", "CUM IN MOUTH V2 BWC (NEW)", "COVERED IN CUM (NEW)"
+],
+"HANDJOBS": [
+"DOUBLE BBC HANDJOB", "BBC MEASURE FOREARM", "HANDJOB CUM IN YOUR FACE",
+"POV HANDJOB FACIAL",
+"BBC Handjob", "Size Cuckold Vs BBC", "Handjob Smile Cut V2",
+"BIG DICK MASSSAGE BWC (NEW)"
+],
+"FOOTJOBS": [
+"SHOW FEET BLACK STKINGS", "FOOTJOB V2 CUMSHOT", "PERFECT FOOTJOB",
+"POV FOOTJOB", "HANDS AND TOES", "HANDS AND TOES V2 CUMSHOT"
+],
+"TITFUCK": [
+"FUCK TITS", "TITFUCK CUMSHOT", "FUCK TITS X CUMSLUT V3",
+"FUCK TITS X DROOL AHEAGO", "TITTY FUCK CUT", "TITTY FUCK CUT X CUMSLUT V3",
+"Laying Tit Fuck Cut (NEW)",
+"BBC TITFUCK X (NEW)", "DOUBLE TTIFUCK V2 (NEW)"
+],
+"PENETRATION": [
+"FRONT VIEW DOGGY 2", "FRONT VIEW PRONE BBC", "ANAL CUT DOGGY",
+"OILY DOGGYSTYLE", "BBC SPITROAST", "2 GIRL DBL BBC DOGGY",
+"CLOSE UP MISSIONARY", "YOU FUCK HER MISSIONARY", "BBC DOUBLE PEN V2",
+"BBC PETITE COWGIRL", "SIDEWAYS BBC ANAL", "GIVE HER A BBC", "PENETRATION STILLS",
+"BBC REVERSE COWGIRL",
+"Hot Missionary",
+"Anal Doggy W/ Friend (NEW)", "Bangbus Van Bang (NEW)", "Close Missionary Cut (NEW)", "Intimate Stroking Backshots (NEW)",
+"BBC Doggy Anal Alt V3",
+"DOGGY ANAL ALT V6 BWC (NEW)", "BBC STANDING FUCK (NEW)", "MISSIONARY ANAL V2 BBC (NEW)",
+"DOGGY ANAL ALT V2 BBC (NEW)", "TEEN ANAL FIDELITY FUCK (NEW)", "CLOSE UP COWGIRL BWC (NEW)"
+],
+"TWERK_X_DANCE": [
+"REGULAR TWERK V7", "DROP & TWERK", "PHUOT HON TIKTOK DANCE",
+"LEG RAISE TWERK", "TWERK V9 TURN & TWERK", "ASS CLAP V2",
+"BigBank TikTok Dance", "Shake that ass",
+"Side Ground Twerk V1 (NEW)",
+"THONG TEASE (NEW)"
+],
+"UNDRESS": [
+"UNDRESS V4", "JIGGLE TITS WALK", "TITTY DROP V2", "TIT REVEAL PLAY",
+"FLUID BOOB SHAKE", "HUGE SAGGY TIT RELEASE", "SHIRT OFF", "TIT TO ASS REVEAL",
+"ASS SIDE", "THE POSE", "GETTING NAKED V1", "2 GIRL UNDRESS FRENCH KISS",
+"NUDE BOUNCE"
+],
+"OTHER": [
+"DROOL AHEAGO", "COCK SHOCK", "GET ON KNEES V2", "CUCK QUEEN HJ TRIBUTE",
+"TABLET CUMTRIBUTE", "THIGH JOB", "REVERSE FACE RIDE", "ON SANTAS KNEES",
+"Look Back", "Runny Mascara Crying",
+"BBC on ass (NEW)", "Christmas Thigh Fuck", "Christmas Blowjob V1",
+"BBC COCKSHOCK V2 (NEW)", "EYE CONTACT RIM JOB (NEW)", "2 GIRLS SHOWER (NEW)"
+],
+"PHOTO ENHANCEMENTS": ["photo enhancement"],
+"VIDEO UNDRESS": ["Undress Any Video!"]
+};
+
+function addItem(index) {
+const container = document.getElementById("order-items");
+const itemDiv = document.createElement("div");
+itemDiv.className = "item";
+
+// Service dropdown
+const serviceLabel = document.createElement("label");
+serviceLabel.innerText = "Select Service:";
+const serviceSelect = document.createElement("select");
+serviceSelect.name = "service_" + index;
+serviceSelect.innerHTML = "<option value=''>--Select Service--</option>";
+for (let s in services) {
+const opt = document.createElement("option");
+opt.value = s; opt.text = s;
+serviceSelect.add(opt);
+}
+
+// Option dropdown
+const optionLabel = document.createElement("label");
+optionLabel.innerText = "Select Option:";
+const optionSelect = document.createElement("select");
+optionSelect.name = "option_" + index;
+optionSelect.innerHTML = "<option value=''>--Select Option--</option>";
+optionSelect.disabled = true;
+
+// Quantity & Seconds
+const qtyLabel = document.createElement("label");
+qtyLabel.innerText = "Quantity:";
+const qtyInput = document.createElement("input");
+qtyInput.type = "number"; qtyInput.min = 1; qtyInput.name = "quantity_" + index;
+qtyInput.style.display = "none";
+
+const secLabel = document.createElement("label");
+secLabel.innerText = "Seconds:";
+const secInput = document.createElement("input");
+secInput.type = "text"; secInput.placeholder = "e.g. 8-12"; secInput.name = "seconds_" + index;
+secInput.style.display = "none";
+
+itemDiv.append(serviceLabel, serviceSelect, optionLabel, optionSelect, qtyLabel, qtyInput, secLabel, secInput);
+container.appendChild(itemDiv);
+
+// Service change → populate options + neon glow
+serviceSelect.addEventListener("change", function() {
+optionSelect.innerHTML = "<option value=''>--Select Option--</option>";
+itemDiv.className = "item"; // reset classes
+
+if (this.value) {
+services[this.value].forEach(optName => {
+const opt = document.createElement("option");
+opt.value = optName; opt.text = optName;
+optionSelect.add(opt);
+});
+optionSelect.disabled = false;
+
+// Neon category glow
+switch(this.value) {
+case "BLOWJOBS": itemDiv.classList.add("blowjobs"); break;
+case "CUMSHOTS": itemDiv.classList.add("cumshots"); break;
+case "HANDJOBS": itemDiv.classList.add("handjobs"); break;
+case "FOOTJOBS": itemDiv.classList.add("footjobs"); break;
+case "TITFUCK": itemDiv.classList.add("titfuck"); break;
+case "PENETRATION": itemDiv.classList.add("penetration"); break;
+case "TWERK_X_DANCE": itemDiv.classList.add("twerk"); break;
+case "UNDRESS": itemDiv.classList.add("undress"); break;
+case "OTHER": itemDiv.classList.add("other"); break;
+case "PHOTO ENHANCEMENTS": itemDiv.classList.add("photo-enhancements"); break;
+case "VIDEO UNDRESS": itemDiv.classList.add("video-undress"); break;
+}
+} else {
+optionSelect.disabled = true;
+qtyInput.style.display = secInput.style.display = "none";
+}
+});
+
+// Option selected → show quantity & seconds conditionally
+optionSelect.addEventListener("change", function() {
+if (this.value) {
+qtyInput.style.display = "block";
+if (serviceSelect.value !== "PHOTO ENHANCEMENTS") {
+secInput.style.display = "block";
+} else {
+secInput.style.display = "none";
+}
+} else {
+qtyInput.style.display = secInput.style.display = "none";
+}
+});
+}
+
+// Preload 500 items
+for(let i = 1; i <= 500; i++) addItem(i);
+</script>
+</body>
+</html>
